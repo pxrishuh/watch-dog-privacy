@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Watchdog Privacy Policy</title>
+  <style>
+    :root{
+      --bg:#f7f8fa;
+      --card:#ffffff;
+      --text:#111827;
+      --muted:#6b7280;
+      --border:#e6e8ef;
+      --accent:#e53935;
+      --link:#2563eb;
+      --radius:16px;
+      --max:900px;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --bg:#0c0f14;
+        --card:#111826;
+        --text:#e5e7eb;
+        --muted:#9ca3af;
+        --border:#273244;
+        --accent:#fb7185;
+        --link:#60a5fa;
+      }
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    header{
+      padding:32px 16px 12px;
+    }
+    .wrap{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 16px 40px;
+    }
+    .topbar{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+      margin-bottom:14px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width:260px;
+    }
+    .logo{
+      width:44px;
+      height:44px;
+      border-radius:14px;
+      background:color-mix(in srgb, var(--accent) 18%, transparent);
+      border:1px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+      display:grid;
+      place-items:center;
+      font-weight:800;
+      color:var(--accent);
+      user-select:none;
+    }
+    h1{
+      font-size:clamp(22px, 3.4vw, 34px);
+      margin:0;
+      letter-spacing:-0.02em;
+    }
+    .meta{
+      color:var(--muted);
+      font-size:14px;
+      margin-top:6px;
+    }
+    nav{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    nav a{
+      text-decoration:none;
+      color:var(--text);
+      border:1px solid var(--border);
+      background:color-mix(in srgb, var(--card) 90%, transparent);
+      padding:8px 10px;
+      border-radius:999px;
+      font-size:13px;
+    }
+    nav a:hover{border-color:color-mix(in srgb, var(--accent) 45%, var(--border))}
+    main{padding:0 0 30px}
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.04);
+      margin:12px 0;
+    }
+    h2{
+      margin:0 0 10px;
+      font-size:18px;
+      letter-spacing:-0.01em;
+    }
+    h3{
+      margin:14px 0 8px;
+      font-size:15px;
+    }
+    p{margin:10px 0;color:var(--text)}
+    ul{margin:10px 0 10px 22px}
+    li{margin:6px 0}
+    .muted{color:var(--muted)}
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background:color-mix(in srgb, var(--accent) 10%, transparent);
+      color:var(--text);
+      font-size:13px;
+      margin:6px 6px 0 0;
+    }
+    a{color:var(--link)}
+    code{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.95em;
+      background: color-mix(in srgb, var(--border) 30%, transparent);
+      padding: 2px 6px;
+      border-radius: 8px;
+    }
+    footer{
+      padding:20px 16px 40px;
+      color:var(--muted);
+      font-size:13px;
+      text-align:center;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:12px;
+    }
+    .col-6{grid-column: span 6}
+    .col-12{grid-column: span 12}
+    @media (max-width: 720px){
+      .col-6{grid-column: span 12}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <div class="brand">
+          <div class="logo">WD</div>
+          <div>
+            <h1>Privacy Policy</h1>
+            <div class="meta">
+              For the Watchdog app • Developer: <strong>cypher</strong> • Effective date: <strong>January 31, 2026</strong>
+            </div>
+          </div>
+        </div>
+        <nav aria-label="On-page navigation">
+          <a href="#overview">Overview</a>
+          <a href="#data-we-collect">Data We Collect</a>
+          <a href="#how-we-use">How We Use Data</a>
+          <a href="#sharing">Sharing</a>
+          <a href="#security">Security</a>
+          <a href="#children">Children</a>
+          <a href="#changes">Changes</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="card" id="overview">
+        <h2>Overview</h2>
+        <p>
+          Watchdog is a local-first file integrity and risk analyzer. It lets you select files on your device,
+          computes cryptographic hashes (e.g., SHA-256), and displays heuristic indicators to help you understand
+          whether a file may have changed or contains suspicious patterns.
+        </p>
+        <p class="muted">
+          This policy explains what information the app processes, where it is stored, and your choices.
+        </p>
+        <div>
+          <span class="badge">No account required</span>
+          <span class="badge">No cloud upload by default</span>
+          <span class="badge">Local storage only</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <section class="card col-6" id="data-we-collect">
+        <h2>Information the App Processes</h2>
+        <p>
+          Watchdog processes data that you choose to provide by selecting a file. Depending on your actions,
+          the app may handle:
+        </p>
+        <ul>
+          <li><strong>File metadata</strong> (file name, file size, and timestamps shown by the system picker).</li>
+          <li><strong>File content</strong> (temporarily in memory) to compute hashes and run local heuristics.</li>
+          <li><strong>Computed results</strong> such as SHA-256 hash, heuristic scores, and keyword hits.</li>
+          <li><strong>Optional baselines</strong> you save to compare whether a file changed later.</li>
+          <li><strong>Scan history</strong> (a list of previous scan results) saved locally if enabled by the app’s design.</li>
+        </ul>
+        <p class="muted">
+          The app is designed to perform analysis on-device. It does not require you to create an account.
+        </p>
+      </section>
+
+      <section class="card col-6" id="how-we-use">
+        <h2>How the App Uses Information</h2>
+        <p>Watchdog uses the processed information to:</p>
+        <ul>
+          <li>Compute cryptographic hashes (e.g., <code>SHA-256</code>) for integrity checks.</li>
+          <li>Compare a file against your saved baseline hash to detect modification.</li>
+          <li>Display heuristic indicators (e.g., “AI-likeness”, “safety score”) for triage purposes.</li>
+          <li>Show scan history and allow you to review or delete it.</li>
+          <li>Let you share an export (e.g., a JSON report) only when you explicitly choose to share.</li>
+        </ul>
+        <p class="muted">
+          Heuristic indicators are best-effort and not a substitute for professional security tools.
+        </p>
+      </section>
+
+      <section class="card col-12" id="storage">
+        <h2>Local Storage</h2>
+        <p>
+          Watchdog stores certain information <strong>locally on your device</strong> to provide the app’s features.
+          This may include scan history, baseline hashes, and your settings. This data remains on your device unless you:
+        </p>
+        <ul>
+          <li>Delete history or wipe data from within the app,</li>
+          <li>Uninstall the app, or</li>
+          <li>Clear the app’s storage via Android system settings.</li>
+        </ul>
+      </section>
+
+      <section class="card col-12" id="sharing">
+        <h2>Sharing &amp; Third Parties</h2>
+        <p>
+          Watchdog does <strong>not</strong> sell your personal data.
+        </p>
+        <p>
+          The app does not upload your files to any server by default. If you use the “Share” feature,
+          the content you share (for example, an exported report) is sent to the app or service you select
+          (email, messaging apps, cloud drive, etc.) and is then governed by that third party’s privacy policy.
+        </p>
+        <p class="muted">
+          If you integrate additional analytics or crash reporting SDKs in the future, this section should be updated accordingly.
+        </p>
+      </section>
+
+      <section class="card col-12" id="permissions">
+        <h2>Permissions</h2>
+        <p>
+          To let you select and analyze files, Watchdog may request access that Android provides for file picking
+          (for example, media read permissions depending on Android version and what you pick).
+          The app uses these permissions only to read the files you select for local analysis.
+        </p>
+      </section>
+
+      <section class="card col-12" id="security">
+        <h2>Security</h2>
+        <p>
+          We take reasonable steps to protect data stored on-device, but no method of storage is 100% secure.
+          You are responsible for maintaining the security of your device (screen lock, OS updates, etc.).
+        </p>
+      </section>
+
+      <section class="card col-12" id="children">
+        <h2>Children’s Privacy</h2>
+        <p>
+          Watchdog is not directed to children under 13, and we do not knowingly collect personal information from children.
+          If you believe a child has provided personal information through the app, contact us and we will help address it.
+        </p>
+      </section>
+
+      <section class="card col-12" id="changes">
+        <h2>Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. When we do, we will revise the “Effective date” at the top of this page.
+          Your continued use of the app after changes means you accept the updated policy.
+        </p>
+      </section>
+
+      <section class="card col-12" id="contact">
+        <h2>Contact</h2>
+        <p>
+          If you have questions or requests related to privacy, contact:
+        </p>
+        <p>
+          <strong>cypher</strong><br />
+          Email: <a href="mailto:cyph3rzw@gmail.com">cyph3rzw@gmail.com</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> cypher • Watchdog Privacy Policy • Effective January 31, 2026
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
